@@ -1,0 +1,19 @@
+# Dependencies
+**/node_modules/
+
+# Build output
+**/dist/
+**/.dist/
+
+# Local secrets and deployment state
+**/.env
+**/.env.*
+!**/.env.example
+**/.vercel/
+
+# Runtime uploads
+/backend/storage/uploads/
+
+# macOS metadata
+.DS_Store
+__MACOSX/

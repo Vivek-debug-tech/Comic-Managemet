@@ -1,0 +1,63 @@
+
+body {
+	margin: 0;
+	background: #0b1220;
+	color: #e6eef8;
+}
+
+/* Matte Carbon grid pattern */
+body::before {
+	content: "";
+	position: fixed;
+	top: 0; left: 0; right: 0; bottom: 0;
+	pointer-events: none;
+	z-index: 0;
+}
+
+h1 { color: #ffd700; }
+
+.bg-matte-carbon { background-color: #101114 !important; }
+.bg-gunmetal { background-color: #1a1d21 !important; }
+.border-panel { border: 1px solid #374151 !important; }
+.border-top-electric { border-top: 2px solid #2563EB !important; }
+.circuit-dot { width: 10px; height: 10px; border-radius: 50%; display: inline-block; background: #10B981; }
+.error-dot { width: 10px; height: 10px; border-radius: 50%; display: inline-block; background: #EF4444; }
+.stencil-label {
+	font-family: 'Roboto Mono', monospace;
+	letter-spacing: 0.15em;
+	font-weight: 700;
+	color: #e6eef8;
+	text-transform: uppercase;
+	background: none;
+	border: none;
+	padding: 0;
+}
+.lcd-input {
+	background: #000;
+	color: #fff;
+	font-family: 'Roboto Mono', monospace;
+	border: none;
+	border-bottom: 2px solid #fff;
+	outline: none;
+	border-radius: 0;
+	padding: 8px 12px;
+	transition: border-color 0.2s;
+}
+.lcd-input:focus {
+	border-bottom: 2px solid #2563EB;
+}
+.btn-signin {
+	background: #2563EB;
+	color: #fff;
+	border: none;
+	border-radius: 0;
+	font-family: 'Roboto Mono', monospace;
+	font-weight: 600;
+	letter-spacing: 0.08em;
+	box-shadow: none;
+	transition: filter 0.2s, background 0.2s;
+}
+.btn-signin:hover {
+	filter: brightness(1.15);
+	background: #2563EB;
+}
